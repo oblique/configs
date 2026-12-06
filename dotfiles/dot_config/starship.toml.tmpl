@@ -62,6 +62,6 @@ disabled = true
 
 [custom.sandbox]
 when = "test -d /run/sandbox"
-command = "echo sandbox:${SANDBOX_NAME:-\\?}:${SANDBOX_ID:-\\?}"
+command = "echo sandbox:${SANDBOX_ID:-\\?}"
 format = "[\\($output\\)]($style) "
 style = "bold red"
