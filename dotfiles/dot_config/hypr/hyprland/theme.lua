@@ -26,7 +26,7 @@ hl.config({
     border_size = 1,
     col = {
       active_border = "rgb(8786d7)",
-      inactive_border = "rgb(303030)",
+      inactive_border = "rgb(0b0b0b)",
     },
   },
   decoration = {
@@ -38,9 +38,9 @@ hl.config({
   group = {
     col = {
       border_active = "rgb(8786d7)",
-      border_inactive = "rgb(303030)",
+      border_inactive = "rgb(0b0b0b)",
       border_locked_active = "rgb(8786d7)",
-      border_locked_inactive = "rgb(303030)",
+      border_locked_inactive = "rgb(0b0b0b)",
     },
     groupbar = {
       col = {
@@ -53,7 +53,7 @@ hl.config({
   },
   misc = {
     font_family = "Cantarell",
-    background_color = "rgb(101010)",
+    background_color = "rgb(0b0b0b)",
     disable_hyprland_logo = true,
     disable_splash_rendering = true,
     force_default_wallpaper = 0,
